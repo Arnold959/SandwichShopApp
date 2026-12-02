@@ -17,4 +17,3 @@ public class RegularTopping extends Topping {
         return category +": "+super.getDescription();
     }
 }
-//Add included toppings sauces and sides
