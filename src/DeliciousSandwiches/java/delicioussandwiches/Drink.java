@@ -25,4 +25,3 @@ public class Drink implements OrderItem {
         return size +" "+flavor+" drink";
     }
 }
-//Add drink sizes and pricing

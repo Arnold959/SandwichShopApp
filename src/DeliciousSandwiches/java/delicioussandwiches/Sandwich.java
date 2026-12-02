@@ -53,4 +53,3 @@ public class Sandwich implements OrderItem {
         return description;
     }
 }
-//build customizable sandwich and price calculation
