@@ -1,0 +1,13 @@
+====DELI SANDWICHES===
+4"sandwich on White (not toasted)
+ - Chicken
+ - Lettuce: Topping
+ - Onions: Topping
+ - Tomatoes: Topping
+ - Guacamole: Topping
+ - Mayo: Sauce
+ - Sauce: Side
+ Price:$6.50
+Small Lemonade drink
+ Price:$2.00
+Total: $8.50
