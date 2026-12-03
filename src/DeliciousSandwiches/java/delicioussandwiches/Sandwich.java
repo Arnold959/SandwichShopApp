@@ -17,6 +17,8 @@ public class Sandwich implements OrderItem {
     public void setToasted(boolean toasted) {
         this.toasted = toasted;
     }
+    // Add a topping to the sandwich.
+    public void addTopping(Topping topping) {toppings.add(topping)}
     //Calculate the base sandwich price
     private double getBasePrice() {
         if(size==4){
