@@ -16,12 +16,13 @@ public class ReceiptWriter {
         //Get the current date and time
         LocalDateTime now = LocalDateTime.now();
         //Format the receipt filename
-        DateTimeFormatter format = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
-        Path file = folder.resolve(now.format(format)+".txt");
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyyMMdd-HHmm1ss");
+        //Create the receipt filename.
+        String fileName = now.format(formatter)+".txt";
+        //Set the location of the receipt
+        Path file = folder.resolve(fileName);
         //Save the order details without overwriting a receipt
-        Files.writeString(file,"Date: "+
-                now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"))+"\n"
-                +order.getOrderDetails(),StandardOpenOption.CREATE_NEW);
+        Files.writeString(file,order.getOrderDetails(),StandardOpenOption.CREATE_NEW);
         return file;
     }
 }
