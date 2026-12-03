@@ -99,7 +99,7 @@ interfaces, inheritance, and relationships. It provides a
 visual representation of the object-oriented design used
 throughout the project.
 
-![UML Class Diagram](src/docs/DELI-cious-class-diagram.jpg)
+![UML Class Diagram](src/docs/DELI-cious-class-diagram.png)
 
 ## Pricing
 
